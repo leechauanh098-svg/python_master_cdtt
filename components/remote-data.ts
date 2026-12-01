@@ -58,6 +58,8 @@ const fieldLabels: Record<string, string> = {
   email: 'Email',
   faq_id: 'Mã FAQ',
   gia_tri_quy_doi: 'Giá trị quy đổi',
+  gia_tri_hop_dong: 'Giá trị hợp đồng',
+  'gia tri hop dong': 'Giá trị hợp đồng',
   gia_tri: 'Giá trị',
   gia_tri_hien_tai: 'Giá trị hiện tại',
   gia_tri_trung_binh: 'Giá trị trung bình',
